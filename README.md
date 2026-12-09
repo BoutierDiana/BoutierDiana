@@ -1,16 +1,22 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E0854,50:7B2CBF,100:C77DFF&height=200&section=header&text=Diana%20Boutier&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Systems%20Engineering%20%7C%20AWS%20SBG%20UPSA&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+</p>
+# Hi, I'm Diana 💜
 
-<!--
-**BoutierDiana/BoutierDiana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔮 Systems Engineering student at **UPSA** (Santa Cruz, Bolivia), passionate about building mobile and web apps and working with relational databases.
 
-Here are some ideas to get you started:
+🟣 Currently **Leader & Founder** of [AWS SBG UPSA](https://www.instagram.com/aws.sbg.upsa?avpt=MTFucjI0MWdmMTds)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🪻 This is my **learning zone**: here you'll find my projects and experiments as I keep growing as a developer.
+
+👾 Always curious, always learning.
+## 🟣 Connect with me
+
+[![Instagram](https://img.shields.io/badge/Instagram-8A2BE2?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dboutier.v?evlk=MXRrOW04MmYwdWYxbw==)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6A0DAD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diana-boutier-vaca-b571933b0/)
+[![Gmail](https://img.shields.io/badge/Gmail-9B59B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dboutiervaca@gmail.com)
+
+💜 dboutiervaca@gmail.com
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C77DFF,50:7B2CBF,100:2E0854&height=120&section=footer" width="100%"/>
+</p>
