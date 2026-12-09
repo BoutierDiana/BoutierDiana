@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E0854,50:7B2CBF,100:C77DFF&height=200&section=header&text=Diana%20Boutier&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Systems%20Engineering%20%7C%20AWS%20SBG%20UPSA&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 </p>
-# Hi, I'm Diana 💜
+<h1>Hi, I'm Diana 💜</h1>
 
 🔮 Systems Engineering student at **UPSA** (Santa Cruz, Bolivia), passionate about building mobile and web apps and working with relational databases.
 
